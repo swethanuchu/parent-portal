@@ -1,0 +1,70 @@
+{
+    "parents": [
+        {"id": 1, "email": "ravi.sharma@demo.com", "password": "e10adc3949ba59abbe56e057f20f883e", "student_id": 101, "name": "Ravi Sharma", "phone": "9876543210"},
+        {"id": 2, "email": "priya.patel@demo.com", "password": "e10adc3949ba59abbe56e057f20f883e", "student_id": 102, "name": "Priya Patel", "phone": "9876543211"},
+        {"id": 3, "email": "amit.singh@demo.com", "password": "e10adc3949ba59abbe56e057f20f883e", "student_id": 103, "name": "Amit Singh", "phone": "9876543212"},
+        {"id": 4, "email": "sneha.reddy@demo.com", "password": "e10adc3949ba59abbe56e057f20f883e", "student_id": 104, "name": "Sneha Reddy", "phone": "9876543213"},
+        {"id": 5, "email": "vikram.joshi@demo.com", "password": "e10adc3949ba59abbe56e057f20f883e", "student_id": 105, "name": "Vikram Joshi", "phone": "9876543214"}
+    ],
+    "students": [
+        {"id": 101, "name": "Arjun Sharma", "semester": "2-2", "roll_no": "101", "admission_no": "ADM2024001", "father_name": "Ravi Sharma", "mother_name": "Anita Sharma", "dob": "2010-05-15"},
+        {"id": 102, "name": "Kavya Patel", "semester": "1-2", "roll_no": "205", "admission_no": "ADM2024002", "father_name": "Rajesh Patel", "mother_name": "Priya Patel", "dob": "2011-08-22"},
+        {"id": 103, "name": "Rahul Singh", "semester": "3-1", "roll_no": "312", "admission_no": "ADM2023001", "father_name": "Amit Singh", "mother_name": "Neha Singh", "dob": "2009-12-10"},
+        {"id": 104, "name": "Ananya Reddy", "semester": "1-1", "roll_no": "408", "admission_no": "ADM2024003", "father_name": "Suresh Reddy", "mother_name": "Sneha Reddy", "dob": "2012-03-18"},
+        {"id": 105, "name": "Rohan Joshi", "semester": "4-1", "roll_no": "515", "admission_no": "ADM2022001", "father_name": "Vikram Joshi", "mother_name": "Meera Joshi", "dob": "2008-07-25"}
+    ],
+    "attendance": [
+        {"student_id": 101, "date": "2026-04-01", "status": "Present"},
+        {"student_id": 101, "date": "2026-04-02", "status": "Present"},
+        {"student_id": 101, "date": "2026-04-03", "status": "Absent"},
+        {"student_id": 101, "date": "2026-04-04", "status": "Present"},
+        {"student_id": 101, "date": "2026-04-05", "status": "Present"},
+        {"student_id": 102, "date": "2026-04-01", "status": "Present"},
+        {"student_id": 102, "date": "2026-04-02", "status": "Absent"},
+        {"student_id": 102, "date": "2026-04-03", "status": "Present"},
+        {"student_id": 102, "date": "2026-04-04", "status": "Present"},
+        {"student_id": 102, "date": "2026-04-05", "status": "Present"},
+        {"student_id": 103, "date": "2026-04-01", "status": "Present"},
+        {"student_id": 103, "date": "2026-04-02", "status": "Present"},
+        {"student_id": 103, "date": "2026-04-03", "status": "Present"},
+        {"student_id": 103, "date": "2026-04-04", "status": "Absent"},
+        {"student_id": 103, "date": "2026-04-05", "status": "Present"},
+        {"student_id": 104, "date": "2026-04-01", "status": "Absent"},
+        {"student_id": 104, "date": "2026-04-02", "status": "Present"},
+        {"student_id": 104, "date": "2026-04-03", "status": "Present"},
+        {"student_id": 104, "date": "2026-04-04", "status": "Present"},
+        {"student_id": 104, "date": "2026-04-05", "status": "Absent"},
+        {"student_id": 105, "date": "2026-04-01", "status": "Present"},
+        {"student_id": 105, "date": "2026-04-02", "status": "Present"},
+        {"student_id": 105, "date": "2026-04-03", "status": "Present"},
+        {"student_id": 105, "date": "2026-04-04", "status": "Present"},
+        {"student_id": 105, "date": "2026-04-05", "status": "Present"}
+    ],
+    "results": [
+        {"student_id": 104, "subject": "M and C", "marks": 78, "total_marks": 100, "exam_date": "2026-03-15", "grade": "B+"},
+        {"student_id": 104, "subject": "Physics", "marks": 82, "total_marks": 100, "exam_date": "2026-03-16", "grade": "A-"},
+        {"student_id": 104, "subject": "BEE", "marks": 75, "total_marks": 100, "exam_date": "2026-03-17", "grade": "B"},
+        {"student_id": 102, "subject": "ODEVC", "marks": 85, "total_marks": 100, "exam_date": "2026-03-15", "grade": "A"},
+        {"student_id": 102, "subject": "EDC", "marks": 80, "total_marks": 100, "exam_date": "2026-03-16", "grade": "A-"},
+        {"student_id": 102, "subject": "CHEM", "marks": 88, "total_marks": 100, "exam_date": "2026-03-17", "grade": "A"},
+        {"student_id": 101, "subject": "MSF", "marks": 72, "total_marks": 100, "exam_date": "2026-03-15", "grade": "B"},
+        {"student_id": 101, "subject": "OS", "marks": 68, "total_marks": 100, "exam_date": "2026-03-16", "grade": "C+"},
+        {"student_id": 101, "subject": "COA", "marks": 70, "total_marks": 100, "exam_date": "2026-03-17", "grade": "B-"},
+        {"student_id": 101, "subject": "DM", "marks": 85, "total_marks": 100, "exam_date": "2026-03-18", "grade": "A"},
+        {"student_id": 101, "subject": "DBMS", "marks": 78, "total_marks": 100, "exam_date": "2026-03-19", "grade": "B+"},
+        {"student_id": 101, "subject": "JAVA", "marks": 82, "total_marks": 100, "exam_date": "2026-03-20", "grade": "A-"},
+        {"student_id": 103, "subject": "IAI", "marks": 75, "total_marks": 100, "exam_date": "2026-03-15", "grade": "B"},
+        {"student_id": 103, "subject": "SE", "marks": 80, "total_marks": 100, "exam_date": "2026-03-16", "grade": "A-"},
+        {"student_id": 103, "subject": "DS", "marks": 72, "total_marks": 100, "exam_date": "2026-03-17", "grade": "B"},
+        {"student_id": 105, "subject": "Advanced DBMS", "marks": 85, "total_marks": 100, "exam_date": "2026-03-15", "grade": "A"},
+        {"student_id": 105, "subject": "Cloud Computing", "marks": 78, "total_marks": 100, "exam_date": "2026-03-16", "grade": "B+"},
+        {"student_id": 105, "subject": "Project Work", "marks": 88, "total_marks": 100, "exam_date": "2026-03-17", "grade": "A"}
+    ],
+    "announcements": [
+        {"id": 1, "title": "📢 Summer Vacation 2026", "description": "College will remain closed from May 1 to June 15. All exams will be completed by April 30.", "date": "2026-04-01"},
+        {"id": 2, "title": "👪 Parent-Teacher Meeting", "description": "Annual PTM scheduled on April 20, 2026 at 10 AM in the main auditorium. Attendance mandatory.", "date": "2026-04-02"},
+        {"id": 3, "title": "📝 Final Exam Schedule", "description": "Term-end examinations will begin from May 20, 2026. Timetable has been uploaded.", "date": "2026-04-03"},
+        {"id": 4, "title": "🏆 Sports Day 2026", "description": "Annual Sports Day will be held on April 25, 2026. Parents are cordially invited.", "date": "2026-04-04"},
+        {"id": 5, "title": "💰 Scholarship Applications", "description": "Applications for merit scholarships are open until April 30, 2026.", "date": "2026-04-05"}
+    ]
+}
